@@ -1,4 +1,7 @@
 # Hospital-Admissions-ER-Performance-Dashboard
+<p align="center">
+  <img src="dashboard.png" width="800" title="Hospital ER Dashboard">
+</p>
 A professional Power BI dashboard for healthcare analytics, focusing on ER performance and patient admission trends.
 Project Overview
 This project delivers a high-performance Business Intelligence (BI) solution designed for healthcare administrators to monitor Emergency Room (ER) efficiency and patient admission trends. Using Power BI, I transformed complex clinical data into a professional dashboard that identifies bottlenecks in patient care and optimizes resource allocation.
