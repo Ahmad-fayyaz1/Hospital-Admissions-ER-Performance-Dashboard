@@ -1,39 +1,37 @@
 # Hospital-Admissions-ER-Performance-Dashboard
 A professional Power BI dashboard for healthcare analytics, focusing on ER performance and patient admission trends.
 Project Overview
-This project provides a comprehensive Business Intelligence solution for healthcare administrators to monitor and analyze hospital operations. Using Power BI, I transformed raw clinical data into an interactive dashboard that tracks patient inflow, ER efficiency, and departmental resource allocation.
+This project delivers a high-performance Business Intelligence (BI) solution designed for healthcare administrators to monitor Emergency Room (ER) efficiency and patient admission trends. Using Power BI, I transformed complex clinical data into a professional dashboard that identifies bottlenecks in patient care and optimizes resource allocation.
 
-The dashboard is designed using the "Accessible Orchid" professional theme, ensuring high readability and a corporate-standard aesthetic.
+The report uses the "Accessible Orchid" theme, balancing advanced data modeling with a clean, executive-standard UI.
 
-🚀 Key Features & Insights
-ER Status Tracking: Real-time monitoring of patient wait times and admission rates to identify bottlenecks in the Emergency Department.
+🚀 Key Technical Features
+ER Patient Flow Analysis: Real-time tracking of patient status (Admitted vs. Discharged) and total patient count to monitor hospital capacity.
 
-Patient Demographics: Deep-dive analysis into admissions by Age Group, Gender, and Medical Department.
+Demographic Segmentation: Integrated deep-dives into admissions by Age Group and Gender, allowing for targeted medical resource planning.
 
-Operational Trends: Visualized peak hours and high-demand days to help with staffing and resource management.
+Departmental Insights: Visualized patient distribution across departments to identify high-pressure areas.
 
-Dynamic Filtering: Users can filter the entire report by date, department, or patient status to find specific operational gaps.
+Temporal Trends: Analyzed patient inflow patterns over time to predict peak hours and staffing requirements.
 
-🛠️ Technical Stack
+🛠️ Technical Stack & Skills
 Tool: Power BI Desktop
 
-Data Modeling: Created a star schema to link patient records with departmental metrics.
+Data Modeling: Engineered a robust schema to handle large-scale patient admission records.
 
-DAX (Data Analysis Expressions): Engineered custom measures to calculate:
+DAX (Data Analysis Expressions): Created custom measures for:
 
-Average Patient Wait Time
+Total Admissions vs. ER Visits
 
-Admission vs. Discharge Ratios
+Average Patient Age by Department
 
-Departmental Throughput
+Dynamic Status Percentage
 
-Visuals Used: Sankey Diagrams, Geospatial Maps, Heat Maps, and Multi-row Cards for KPI tracking.
+Advanced Visualization: Utilized multi-row cards for KPIs, interactive bar charts for age distribution, and status-based pie charts for quick operational snapshots.
 
-📈 Impact
-By utilizing this dashboard, hospital management can:
+📉 Business Impact
+Operational Efficiency: Enables hospital staff to visualize ER congestion at a glance.
 
-Reduce Wait Times: Identify exactly when the ER is overwhelmed.
+Resource Management: Helps administrators allocate doctors and beds based on departmental demand and patient demographics.
 
-Optimize Staffing: Allocate more doctors to high-traffic departments based on historical trends.
-
-Improve Patient Care: Monitor demographics to ensure specialized care is available for high-volume age groups.
+Data-Driven Healthcare: Transitions hospital management from manual tracking to an automated, visual-first decision-making process.s to ensure specialized care is available for high-volume age groups.
